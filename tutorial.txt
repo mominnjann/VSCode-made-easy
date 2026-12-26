@@ -1,0 +1,42 @@
+Hi guys in this video we will minimalize vs code to avoid ai and all 
+
+and will remove distractions
+
+if you havent install vs code yet you can install with this bash file
+
+now lets open vs code
+
+this is user setting which can disable many distraction things 
+
+you can read their values and enable disable according to your choice
+
+for now i will use all of these commands 
+
+open commnad palette
+
+most of the things like ai copilot is goneeee
+
+
+most of the things have been made simple
+
+if u want to make it like vim u can install its extension
+
+this theme will make vs code editor like vim experience
+
+u can toggle theme by your won taste 
+
+I prefer dark so i will keep it
+
+
+if u want setting.json
+
+u can get it from my public repo
+
+link will be in discription
+
+if u want to remove file icon u can disable them 
+
+i love them so i will not remove 
+
+thats it for today 
+
